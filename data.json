@@ -1,256 +1,291 @@
 {
-  "galgames": [
-    {"date":"2027-03-25","title":"《白色相簿2 视觉增强版》发售","desc":"AQUAPLUS 制作发行，Leaf 作品，Steam"},
-    {"date":"2027-02-18","title":"《夏日终焉》发售","desc":"CUBE 制作，白舟发行，Steam"},
-    {"date":"2027-02-09","title":"《AMBITIOUS MISSION》发售","desc":"SAGA PLANETS 制作，白舟发行，Steam"},
-    {"date":"2027-02-03","title":"《甜蜜女友3》发售","desc":"AZARASHI SOFTWARE 制作，白舟发行，Steam"},
-    {"date":"2027-01-27","title":"《同级生2：冬季热潮》发售","desc":"elf 制作，白舟发行，Steam"},
-    {"date":"2027-01-26","title":"《废村少女 ～魅惑迷离的笼之乡～》发售","desc":"Escu:de（小E社）制作，白舟发行，Steam"},
-    {"date":"2027-01-16","title":"《染红的街道》发售","desc":"feng 制作，Sekai Project 发行，无中文，Steam"},
-    {"date":"2027-01-13","title":"《错位兄妹的崩坏伦理观》发售","desc":"CloverGAME 制作，Kagami Games 发行，Steam"},
-    {"date":"2027-01-08","title":"《恋爱，初次见面》发售","desc":"ASa Project 制作，Kagura Games 发行，Steam"},
-
-    {
-      "date": "2026-12-07",
-      "title": "《春开，意遥遥。》发售",
-      "desc": "Sumikko Soft 制作，Sekai Project 发行，Steam"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "《夺人所爱才是爱》发售",
-      "desc": "darkone 制作，白舟发行，Steam"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "《KARAKARA3》发售",
-      "desc": "calme 制作，Sekai Project 发行，Steam"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "《Monkeys! ¡》发售",
-      "desc": "春风社 白舟发行"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "《妹调教日记》发售",
-      "desc": "TamaMako发行"
-    },
-    {
-      "date": "2026-09-30",
-      "title": "《白线》发售",
-      "desc": "国gal"
-    },
-    {
-      "date": "2026-12-31",
-      "title": "《越界恋人》发售",
-      "desc": "水晶社新作 tamoko发行"
-    },
-    {
-      "date": "09-19",
-      "title": "月岛织姬生日",
-      "desc": "壳之少女系列"
-    },
-    {
-      "date": "2027-01-29",
-      "title": "Karanoshojo fhd日版实体发售",
-      "desc": "壳之少女系列"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "Karanoshojo fhd日版实体预约",
-      "desc": "壳之少女系列 http://www.gungnir.co.jp/innocentgrey/karanoshojobox/index.html"
-    },
-    {
-      "date": "2026-08-27",
-      "title": "《COCORO》发售",
-      "desc": "前翼社发行"
-    },
-    {
-      "date": "2026-08-13",
-      "title": "《今天开始做魅魔》发售",
-      "desc": "白舟发行"
-    },
-    {
-      "date": "05-31",
-      "title": "《秋之回忆》系列纪念日",
-      "desc": "在这个细雨绵绵的日子里，重温属于雨中的故事。"
-    },
-    {
-      "date": "2026-06-19",
-      "title": "《樱花，萌放。-as the Night's, Reincarnation-》在steam发售",
-      "desc": "由知名游戏厂商FAVORITE制作，由Syawase Works以及Seikei Production代理发行。"
-    },
-    {
-      "date": "03-27",
-      "title": "露娜sama生日",
-      "desc": "朝日 好久不见"
-    },
-    {
-      "date": "08-28",
-      "title": "亚托莉的生日",
-      "desc": "我是高性能的嘛!"
-    },
-    {
-      "date": "06-06",
-      "title": "冬子的生日",
-      "desc": "我喜欢画画，让我给世界画上颜色"
-    },
-    {
-      "date": "2026-06-18",
-      "title": "kagami游戏宣布",
-      "desc": ""
-    },
-    {
-      "date": "2026-06-26",
-      "title": "《年上彼女2》发售",
-      "desc": "海豹社新作"
-    },
-    {
-      "date": "2026-06-26",
-      "title": "《恋因天赐》发售",
-      "desc": "kagami games 发行"
-    },
-    {
-      "date": "2026-06-26",
-      "title": "",
-      "desc": "月石社新作"
-    },
-    {
-      "date": "2026-09-25",
-      "title": "《三角圆舞曲》发售",
-      "desc": "kagami games发行"
-    },
-    {
-      "date": "2026-06-26",
-      "title": "『as:9-nine- ARTEISIA』发售",
-      "desc": "调色板新作"
-    },
-    {
-      "date": "2026-06-26",
-      "title": "《放学后的灰姑娘 1＋2 Full HD Remaster》",
-      "desc": ""
-    },
-    {
-      "date": "2026-08-25",
-      "title": "《千层恋心》",
-      "desc": "音符社重置 kagami games发行"
-    },
-    {
-      "date": "2026-08-28",
-      "title": "《痴情妹妹纱雪的兄控日记》",
-      "desc": "新作"
-    },
-    {
-      "date": "2026-07-12",
-      "title": "旋涡社解散",
-      "desc": ""
-    },
-    {
-      "date": "2026-09-10",
-      "title": "《冬旅，方冥冥》发售",
-      "desc": "silky's plus制作 白舟发行"
-    },
-    {
-      "date": "2026",
-      "title": "《废村少女》发售",
-      "desc": "白舟发行"
-    },
-    {
-      "date": "2026-07-15",
-      "title": "《常轨脱离Creative》下架steam",
-      "desc": ""
-    },
-    {
-      "date": "2026-09-10",
-      "title": "《向日葵的教会与漫长的暑假》发售",
-      "desc": "枕社制作 kagami games发行"
-    },
-    {
-      "date": "2026-08-14",
-      "title": "《小小吸血姬》发售",
-      "desc": "kagami games发行"
-    },
-    {
-      "date": "07-21",
-      "title": "",
-      "desc": "CIALLO~ 0721快乐"
-    },
-    {
-      "date": "2026-08-12",
-      "title": "《我的傲娇妹妹》跳票",
-      "desc": "SuiKa Soft开发 LSP发行"
-    },
-    {
-      "date": "2026-07-27",
-      "title": "《妹天堂2》发行",
-      "desc": "MOON STONE开发 kagami games发行"
-    },
-    {
-      "date": "08-01",
-      "title": "妃玲奈生日快乐",
-      "desc": "央路 你讨厌下雪吗"
-    },
-    {
-      "date": "",
-      "title": "鏖咒之屿",
-      "desc": "钟表社出品 白舟发行"
-    },
-    {
-      "date": "2026-08-10",
-      "title": "paper2Gal发售",
-      "desc": ""
-    },
-    {
-      "date": "2026-08-26",
-      "title": "《无尽的平安夜》发售",
-      "desc": "minori制作 sunflower发行"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "《兰斯7 战国Rance》上线steam",
-      "desc": "alicesoft制作 mg kg发行"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "《恋爱我就借走咯》发售",
-      "desc": "HOOKSOFT 发行"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "《白线》发售",
-      "desc": "planC 发行 / Steam"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "《樱之诗 HD》发售",
-      "desc": "枕（Makura）制作，白舟（Shiravune）发行 / Steam"
-    }
-  ],
-  "plants": [
-    {
-      "name": "龟背竹",
-      "img": "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=500",
-      "desc": "喜温暖潮湿环境，切忌强光暴晒，大叶片非常适合北欧风装饰。"
-    },
-    {
-      "name": "马豆草",
-      "img": "https://images.unsplash.com/photo-1545241047-6083a3684587?w=500",
-      "desc": "生命力顽强，绿意盎然，放在书桌前非常护眼。"
-    },
-    {
-      "name": "夏枯草 Prunella vulgaris",
-      "img": "./xakucao.jpg",
-      "desc": "5月山野草本。高约0.3米，茎方有棱披毛。最奇特处在于其10-20厘米长的顶生花序，形似小玉米。紫白相间的唇形小花‘上二下三’，包裹在尖刺交错、背上有毛的苞片中，初夏极盛。唇形目唇形科夏枯草属 轮伞花序 茎四梭形直立 具节硬毛 花朵和苞片严格轮生"
-    },
-    {
-      "name": "皱叶酸模 Rumex crispus L.",
-      "img": "./suanmo.jpg",
-      "desc": "5月份形态：茎带竖直纹理，边缘带着标志性的波浪状褶皱，花序环状簇生，心形花被片，有小齿。蓼科、酸模属多年生草本植物"
-    },
-    {
-      "name": "未识别",
-      "img": "./noname.jpg",
-      "desc": "5月份木本 树高1-2米或更高 叶长5-10厘米 对生 新枝红色 新生叶在内侧 椭圆形叶片 球果 五瓣 紫黑色至红色 绿枝与果分开"
-    }
-  ]
+    "galgames":  [
+                     {
+                         "date":  "2027-03-25",
+                         "title":  "《白色相簿2 视觉增强版》发售",
+                         "desc":  "AQUAPLUS 制作发行，Leaf 作品，Steam"
+                     },
+                     {
+                         "date":  "2027-02-18",
+                         "title":  "《夏日终焉》发售",
+                         "desc":  "CUBE 制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2027-02-16",
+                         "title":  "《鏖咒之屿》发售",
+                         "desc":  "CLOCKUP（钟表社）制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2027-02-09",
+                         "title":  "《AMBITIOUS MISSION》发售",
+                         "desc":  "SAGA PLANETS 制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2027-02-03",
+                         "title":  "《甜蜜女友3》发售",
+                         "desc":  "AZARASHI SOFTWARE 制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2027-01-29",
+                         "title":  "Karanoshojo fhd日版实体发售",
+                         "desc":  "壳之少女系列"
+                     },
+                     {
+                         "date":  "2027-01-27",
+                         "title":  "《同级生2：冬季热潮》发售",
+                         "desc":  "elf 制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2027-01-26",
+                         "title":  "《废村少女 ～魅惑迷离的笼之乡～》发售",
+                         "desc":  "Escu:de（小E社）制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2027-01-16",
+                         "title":  "《染红的街道》发售",
+                         "desc":  "feng 制作，Sekai Project 发行，无中文，Steam"
+                     },
+                     {
+                         "date":  "2027-01-13",
+                         "title":  "《错位兄妹的崩坏伦理观》发售",
+                         "desc":  "CloverGAME 制作，Kagami Games 发行，Steam"
+                     },
+                     {
+                         "date":  "2027-01-08",
+                         "title":  "《恋爱，初次见面》发售",
+                         "desc":  "ASa Project 制作，Kagura Games 发行，Steam"
+                     },
+                     {
+                         "date":  "2026-12-31",
+                         "title":  "《越界恋人》发售",
+                         "desc":  "水晶社新作 tamoko发行"
+                     },
+                     {
+                         "date":  "2026-12-17",
+                         "title":  "《樱之诗 HD》发售",
+                         "desc":  "枕（Makura）制作，白舟（Shiravune）发行 / Steam"
+                     },
+                     {
+                         "date":  "2026-12-07",
+                         "title":  "《春开，意遥遥。》发售",
+                         "desc":  "Sumikko Soft 制作，Sekai Project 发行，Steam"
+                     },
+                     {
+                         "date":  "2026-11-26",
+                         "title":  "《夺人所爱才是爱》发售",
+                         "desc":  "darkone 制作，白舟发行，Steam"
+                     },
+                     {
+                         "date":  "2026-11-24",
+                         "title":  "《KARAKARA3》发售",
+                         "desc":  "calme 制作，Sekai Project 发行，Steam"
+                     },
+                     {
+                         "date":  "2026-11-17",
+                         "title":  "《Monkeys! ¡》发售",
+                         "desc":  "春风社 白舟发行"
+                     },
+                     {
+                         "date":  "2026-11-11",
+                         "title":  "《恋爱我就借走咯》发售",
+                         "desc":  "HOOKSOFT 发行"
+                     },
+                     {
+                         "date":  "2026-11-04",
+                         "title":  "《妹调教日记》发售",
+                         "desc":  "TamaMako发行"
+                     },
+                     {
+                         "date":  "2026-11-01",
+                         "title":  "《白线》发售",
+                         "desc":  "planC 发行 / Steam"
+                     },
+                     {
+                         "date":  "2026-10-02",
+                         "title":  "《兰斯7 战国Rance》上线steam",
+                         "desc":  "alicesoft制作 mg kg发行"
+                     },
+                     {
+                         "date":  "2026-09-30",
+                         "title":  "《白线》发售",
+                         "desc":  "国gal"
+                     },
+                     {
+                         "date":  "2026-09-25",
+                         "title":  "《三角圆舞曲》发售",
+                         "desc":  "kagami games发行"
+                     },
+                     {
+                         "date":  "2026-09-18",
+                         "title":  "Karanoshojo fhd日版实体预约",
+                         "desc":  "壳之少女系列 http://www.gungnir.co.jp/innocentgrey/karanoshojobox/index.html"
+                     },
+                     {
+                         "date":  "2026-09-10",
+                         "title":  "《向日葵的教会与漫长的暑假》发售",
+                         "desc":  "枕社制作 kagami games发行"
+                     },
+                     {
+                         "date":  "2026-09-10",
+                         "title":  "《冬旅，方冥冥》发售",
+                         "desc":  "silky\u0027s plus制作 白舟发行"
+                     },
+                     {
+                         "date":  "2026-08-28",
+                         "title":  "《痴情妹妹纱雪的兄控日记》",
+                         "desc":  "新作"
+                     },
+                     {
+                         "date":  "2026-08-27",
+                         "title":  "《COCORO》发售",
+                         "desc":  "前翼社发行"
+                     },
+                     {
+                         "date":  "2026-08-26",
+                         "title":  "《无尽的平安夜》发售",
+                         "desc":  "minori制作 sunflower发行"
+                     },
+                     {
+                         "date":  "2026-08-25",
+                         "title":  "《千层恋心》",
+                         "desc":  "音符社重置 kagami games发行"
+                     },
+                     {
+                         "date":  "2026-08-14",
+                         "title":  "《小小吸血姬》发售",
+                         "desc":  "kagami games发行"
+                     },
+                     {
+                         "date":  "2026-08-13",
+                         "title":  "《今天开始做魅魔》发售",
+                         "desc":  "白舟发行"
+                     },
+                     {
+                         "date":  "2026-08-12",
+                         "title":  "《我的傲娇妹妹》跳票",
+                         "desc":  "SuiKa Soft开发 LSP发行"
+                     },
+                     {
+                         "date":  "2026-08-10",
+                         "title":  "paper2Gal发售",
+                         "desc":  ""
+                     },
+                     {
+                         "date":  "2026-07-27",
+                         "title":  "《妹天堂2》发行",
+                         "desc":  "MOON STONE开发 kagami games发行"
+                     },
+                     {
+                         "date":  "2026-07-15",
+                         "title":  "《常轨脱离Creative》下架steam",
+                         "desc":  ""
+                     },
+                     {
+                         "date":  "2026-07-12",
+                         "title":  "旋涡社解散",
+                         "desc":  ""
+                     },
+                     {
+                         "date":  "2026-06-26",
+                         "title":  "《年上彼女2》发售",
+                         "desc":  "海豹社新作"
+                     },
+                     {
+                         "date":  "2026-06-26",
+                         "title":  "《恋因天赐》发售",
+                         "desc":  "kagami games 发行"
+                     },
+                     {
+                         "date":  "2026-06-26",
+                         "title":  "『as:9-nine- ARTEISIA』发售",
+                         "desc":  "调色板新作"
+                     },
+                     {
+                         "date":  "2026-06-26",
+                         "title":  "",
+                         "desc":  "月石社新作"
+                     },
+                     {
+                         "date":  "2026-06-26",
+                         "title":  "《放学后的灰姑娘 1＋2 Full HD Remaster》",
+                         "desc":  ""
+                     },
+                     {
+                         "date":  "2026-06-19",
+                         "title":  "《樱花，萌放。-as the Night\u0027s, Reincarnation-》在steam发售",
+                         "desc":  "由知名游戏厂商FAVORITE制作，由Syawase Works以及Seikei Production代理发行。"
+                     },
+                     {
+                         "date":  "2026-06-18",
+                         "title":  "kagami游戏宣布",
+                         "desc":  ""
+                     },
+                     {
+                         "date":  "2026",
+                         "title":  "《废村少女》发售",
+                         "desc":  "白舟发行"
+                     },
+                     {
+                         "date":  "09-19",
+                         "title":  "月岛织姬生日",
+                         "desc":  "壳之少女系列"
+                     },
+                     {
+                         "date":  "08-28",
+                         "title":  "亚托莉的生日",
+                         "desc":  "我是高性能的嘛!"
+                     },
+                     {
+                         "date":  "08-01",
+                         "title":  "妃玲奈生日快乐",
+                         "desc":  "央路 你讨厌下雪吗"
+                     },
+                     {
+                         "date":  "07-21",
+                         "title":  "",
+                         "desc":  "CIALLO~ 0721快乐"
+                     },
+                     {
+                         "date":  "06-06",
+                         "title":  "冬子的生日",
+                         "desc":  "我喜欢画画，让我给世界画上颜色"
+                     },
+                     {
+                         "date":  "05-31",
+                         "title":  "《秋之回忆》系列纪念日",
+                         "desc":  "在这个细雨绵绵的日子里，重温属于雨中的故事。"
+                     },
+                     {
+                         "date":  "03-27",
+                         "title":  "露娜sama生日",
+                         "desc":  "朝日 好久不见"
+                     }
+                 ],
+    "plants":  [
+                   {
+                       "name":  "龟背竹",
+                       "img":  "https://images.unsplash.com/photo-1463936575829-25148e1db1b8?w=500",
+                       "desc":  "喜温暖潮湿环境，切忌强光暴晒，大叶片非常适合北欧风装饰。"
+                   },
+                   {
+                       "name":  "马豆草",
+                       "img":  "https://images.unsplash.com/photo-1545241047-6083a3684587?w=500",
+                       "desc":  "生命力顽强，绿意盎然，放在书桌前非常护眼。"
+                   },
+                   {
+                       "name":  "夏枯草 Prunella vulgaris",
+                       "img":  "./xakucao.jpg",
+                       "desc":  "5月山野草本。高约0.3米，茎方有棱披毛。最奇特处在于其10-20厘米长的顶生花序，形似小玉米。紫白相间的唇形小花‘上二下三’，包裹在尖刺交错、背上有毛的苞片中，初夏极盛。唇形目唇形科夏枯草属 轮伞花序 茎四梭形直立 具节硬毛 花朵和苞片严格轮生"
+                   },
+                   {
+                       "name":  "皱叶酸模 Rumex crispus L.",
+                       "img":  "./suanmo.jpg",
+                       "desc":  "5月份形态：茎带竖直纹理，边缘带着标志性的波浪状褶皱，花序环状簇生，心形花被片，有小齿。蓼科、酸模属多年生草本植物"
+                   },
+                   {
+                       "name":  "未识别",
+                       "img":  "./noname.jpg",
+                       "desc":  "5月份木本 树高1-2米或更高 叶长5-10厘米 对生 新枝红色 新生叶在内侧 椭圆形叶片 球果 五瓣 紫黑色至红色 绿枝与果分开"
+                   }
+               ]
 }
