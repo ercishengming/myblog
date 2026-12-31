@@ -1,5 +1,15 @@
 {
   "galgames": [
+    {"date":"2027-03-25","title":"《白色相簿2 视觉增强版》发售","desc":"AQUAPLUS 制作发行，Leaf 作品，Steam"},
+    {"date":"2027-02-18","title":"《夏日终焉》发售","desc":"CUBE 制作，白舟发行，Steam"},
+    {"date":"2027-02-09","title":"《AMBITIOUS MISSION》发售","desc":"SAGA PLANETS 制作，白舟发行，Steam"},
+    {"date":"2027-02-03","title":"《甜蜜女友3》发售","desc":"AZARASHI SOFTWARE 制作，白舟发行，Steam"},
+    {"date":"2027-01-27","title":"《同级生2：冬季热潮》发售","desc":"elf 制作，白舟发行，Steam"},
+    {"date":"2027-01-26","title":"《废村少女 ～魅惑迷离的笼之乡～》发售","desc":"Escu:de（小E社）制作，白舟发行，Steam"},
+    {"date":"2027-01-16","title":"《染红的街道》发售","desc":"feng 制作，Sekai Project 发行，无中文，Steam"},
+    {"date":"2027-01-13","title":"《错位兄妹的崩坏伦理观》发售","desc":"CloverGAME 制作，Kagami Games 发行，Steam"},
+    {"date":"2027-01-08","title":"《恋爱，初次见面》发售","desc":"ASa Project 制作，Kagura Games 发行，Steam"},
+
     {
       "date": "2026-12-07",
       "title": "《春开，意遥遥。》发售",
